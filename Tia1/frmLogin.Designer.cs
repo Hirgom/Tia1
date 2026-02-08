@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             this.Ingresar = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
+            this.frmNombre = new System.Windows.Forms.Label();
             this.Usuario = new System.Windows.Forms.TextBox();
-            this.label2 = new System.Windows.Forms.Label();
+            this.frmContraseña = new System.Windows.Forms.Label();
             this.Contraseña = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
@@ -45,14 +45,14 @@
             this.Ingresar.UseVisualStyleBackColor = true;
             this.Ingresar.Click += new System.EventHandler(this.button1_Click);
             // 
-            // label1
+            // frmNombre
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(138, 83);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(43, 13);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Usuario";
+            this.frmNombre.AutoSize = true;
+            this.frmNombre.Location = new System.Drawing.Point(138, 83);
+            this.frmNombre.Name = "frmNombre";
+            this.frmNombre.Size = new System.Drawing.Size(43, 13);
+            this.frmNombre.TabIndex = 1;
+            this.frmNombre.Text = "Usuario";
             // 
             // Usuario
             // 
@@ -61,14 +61,14 @@
             this.Usuario.Size = new System.Drawing.Size(100, 20);
             this.Usuario.TabIndex = 2;
             // 
-            // label2
+            // frmContraseña
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(138, 132);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(61, 13);
-            this.label2.TabIndex = 3;
-            this.label2.Text = "Contraseña";
+            this.frmContraseña.AutoSize = true;
+            this.frmContraseña.Location = new System.Drawing.Point(138, 132);
+            this.frmContraseña.Name = "frmContraseña";
+            this.frmContraseña.Size = new System.Drawing.Size(61, 13);
+            this.frmContraseña.TabIndex = 3;
+            this.frmContraseña.Text = "Contraseña";
             // 
             // Contraseña
             // 
@@ -83,9 +83,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(608, 418);
             this.Controls.Add(this.Contraseña);
-            this.Controls.Add(this.label2);
+            this.Controls.Add(this.frmContraseña);
             this.Controls.Add(this.Usuario);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.frmNombre);
             this.Controls.Add(this.Ingresar);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frmLogin";
@@ -99,9 +99,9 @@
         #endregion
 
         private System.Windows.Forms.Button Ingresar;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label frmNombre;
         private System.Windows.Forms.TextBox Usuario;
-        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label frmContraseña;
         private System.Windows.Forms.TextBox Contraseña;
     }
 }

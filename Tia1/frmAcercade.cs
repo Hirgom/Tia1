@@ -20,7 +20,7 @@ namespace Tia1
         private void Cerrar_Click(object sender, EventArgs e)
         {
             this.Close();
-            frmAcercade.Close();
+       
         }
     }
 }
